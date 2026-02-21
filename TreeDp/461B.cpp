@@ -60,7 +60,7 @@ void solve(){
 		cin>> col[i];
 	}
 
-    vector<vector<int>> dp(n+1, vector<int>(2, 0));
+    vector<vector<long long>> dp(n+1, vector<ll>(2, 0));
 
 	auto dfs = y_combinator([&](const auto &self, int u)->void{
         vis[u] = 1;
@@ -89,7 +89,7 @@ void solve(){
         }
 	});
     dfs(0);
-    cout << dp[0][1] << endl;
+    cout << int(dp[0][1]) << endl;
 }
 
 signed main() {
